@@ -1,0 +1,37 @@
+name: drift-paper
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pandas
+  - scipy
+  - statsmodels
+  - xarray
+  - rioxarray
+  - rasterio
+  - geopandas
+  - shapely
+  - pyproj
+  - cartopy
+  - matplotlib
+  - pyarrow
+  - pyyaml
+  - requests
+  - tqdm
+  - pytest
+  - ipywidgets
+  - ipykernel
+  - jupyterlab
+  - earthengine-api
+  - pystac-client
+  - odc-stac
+  - planetary-computer
+  - dask
+  - cairosvg
+  - python-docx
+  - pymupdf
+  - pip
+  - pip:
+      - topocorr==0.1.0  # also scripts/point_tables: the point tables of the paper were made on 2026-11-12 with topocorr commit f4eede5 (same sensor, mask, terrain, strata and fitting code as 0.1.0); the matched-years tables on 2026-11-14 with code identical to 0.1.0
+      - eofigs==0.2.1

@@ -1,0 +1,11 @@
+# data and large outputs stay local
+Datasets/**
+!Datasets/README.md
+analyses/**/figures/build/
+*.tif
+*.npz
+# Python and notebooks
+__pycache__/
+.ipynb_checkpoints/
+*.egg-info/
+.env

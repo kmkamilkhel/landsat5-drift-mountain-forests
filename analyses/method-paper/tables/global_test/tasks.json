@@ -1,0 +1,30 @@
+{
+ "drift_globaltest_box": {
+  "id": "PZO2PE6SI2DKEP3SK4Q2MJHW",
+  "submitted": "2026-11-13 22:27:10",
+  "state": "CANCELLED",
+  "error": "Cancelled.",
+  "eecu_h": 0.0
+ },
+ "drift_globaltest_box_v2": {
+  "id": "EC44MIAU2T4XNAIGQJ3NPU6L",
+  "submitted": "2026-11-13 23:29:27",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.006438501675923665
+ },
+ "drift_globaltest_box_v3": {
+  "id": "EV34A52656MEVBCDT7E5OETP",
+  "submitted": "2026-11-13 23:33:48",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.0042959957652621795
+ },
+ "drift_globaltest_box_v3_ref": {
+  "id": "OYXOKFRESM5PL6S4DDTUBULE",
+  "submitted": "2026-11-13 23:33:49",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.003373194005754259
+ }
+}

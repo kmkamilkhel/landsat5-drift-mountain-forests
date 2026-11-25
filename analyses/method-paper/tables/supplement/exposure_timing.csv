@@ -1,0 +1,7 @@
+Site,Path/row,Imputed time,Shift Δt_p (min),44.3 / Δt_p,Points |e| > 0.05,"Scene-by-scene / Eq. (6), common","Scene-by-scene / Eq. (6), path-specific",Spearman
+Kalam,151/35,late,44.3,1.0,3878,1.29,1.29,0.93
+Ghandruk,142/40,no,41.7,1.06,3972,1.24,1.17,0.91
+Centovalli,194/28,no,43.9,1.007,3557,1.27,1.26,0.96
+H.J. Andrews,45/29,no,45.7,0.968,2607,1.09,1.13,0.97
+Aizu,108/34,no,42.2,1.05,3610,0.89,0.85,0.91
+Huilo Huilo,232/88,early,44.3,1.0,2508,0.97,0.97,0.95

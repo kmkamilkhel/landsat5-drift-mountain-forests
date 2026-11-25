@@ -1,0 +1,51 @@
+{
+ "drift_costtest_metadata": {
+  "id": "R3MJNSSZXSGIQ2DSWFXW7OCO",
+  "submitted": "2026-11-13 21:05:12",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 4.711905701292886e-05
+ },
+ "drift_costtest_pilot": {
+  "id": "6P6RZLCGX6WM5G4ZGFHOY4RN",
+  "submitted": "2026-11-13 21:05:43",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.01538310792711046
+ },
+ "drift_costtest_region": {
+  "id": "EJW5WESNQMVGERIHBS2D3KTD",
+  "submitted": "2026-11-13 21:06:25",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.15826478746202258
+ },
+ "drift_costtest_kalam_points": {
+  "id": "W4KR3LUQ7BJIYP3YE32WLWRH",
+  "submitted": "2026-11-13 21:06:34",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.0027177188131544327
+ },
+ "drift_costtest_region_v2": {
+  "id": "VY7KCNWAFUXT5KPEICR3VWHK",
+  "submitted": "2026-11-13 21:17:13",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.1453414747450087
+ },
+ "drift_costtest_kalam_points_v2": {
+  "id": "GGNV6DK6WZEBHZN6224L6NWI",
+  "submitted": "2026-11-13 21:17:22",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.0034165276421440974
+ },
+ "drift_costtest_region_merit": {
+  "id": "VNGID65U42LIEKZDBC37SGIG",
+  "submitted": "2026-11-13 21:25:07",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.12165084838867188
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "drift_global_metadata": {
+  "id": "IXNZZQL6L3EYAZMA4PCEKOGC",
+  "submitted": "2026-11-14 11:38:23",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.0027003031306796605
+ },
+ "drift_global_asia_hkh_0": {
+  "id": "L5LQJ4XOG5MIRNJVGOCS4QAL",
+  "submitted": "2026-11-14 11:44:34",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 7.902497287326389
+ },
+ "drift_global_asia_west_south_0": {
+  "id": "KTA343Q4SAN6DGXMW6KQPD3I",
+  "submitted": "2026-11-14 13:55:23",
+  "export": "drift_global_asia_west_south_0",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 5.420400390625
+ },
+ "drift_global_asia_west_south_1": {
+  "id": "IGOD6OEUYP2EQLHWID4XTXNZ",
+  "submitted": "2026-11-14 13:55:30",
+  "export": "drift_global_asia_west_south_1",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 11.424929470486111
+ },
+ "drift_global_asia_west_south_2": {
+  "id": "MRRRNPPSRR4ET27HS3BWMTSX",
+  "submitted": "2026-11-14 13:55:38",
+  "export": "drift_global_asia_west_south_2",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 2.8610755750868058
+ }
+}

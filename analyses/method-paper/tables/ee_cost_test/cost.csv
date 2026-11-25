@@ -1,0 +1,8 @@
+task,state,eecu_h
+drift_costtest_metadata,COMPLETED,4.711905701292886e-05
+drift_costtest_pilot,COMPLETED,0.01538310792711046
+drift_costtest_region,COMPLETED,0.15826478746202258
+drift_costtest_kalam_points,COMPLETED,0.0027177188131544327
+drift_costtest_region_v2,COMPLETED,0.1453414747450087
+drift_costtest_kalam_points_v2,COMPLETED,0.0034165276421440974
+drift_costtest_region_merit,COMPLETED,0.12165084838867188

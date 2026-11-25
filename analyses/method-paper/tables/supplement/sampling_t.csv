@@ -1,0 +1,14 @@
+Item,Kalam,Ghandruk,Centovalli,H.J. Andrews,Aizu,Huilo Huilo
+L5 scenes,172,156,176,221,196,78
+L7 scenes,156,132,108,147,127,124
+L5 scenes with usable forest obs.,165,153,175,213,164,73
+L7 scenes with usable forest obs.,153,132,107,142,111,123
+Matched years (L5 from 2000),2000-2011 (7 years),2000-2011 (11 years),2000-2011 (12 years),2000-2011 (12 years),2000-2011 (12 years),2001-2011 (11 years)
+W / E points (full record),1634 / 1043,1726 / 1393,903 / 1750,663 / 1220,493 / 2473,1071 / 1682
+"W / E points (paired, NIRv)",1539 / 1000,1398 / 1301,712 / 1573,617 / 1134,198 / 1092,532 / 1339
+"Median usable obs. per point, L5 full",107,84,112,144,59,43
+"Median usable obs. per point, L5 matched",49,45,50,80,37,32
+"Median usable obs. per point, L7 matched",41,54,47,63,21,41
+Minimum obs. per trend,20,20,20,20,20,20
+Points per forest stratum (target 500),500-500,500-500,500-500,500-500,379-500,166-500
+Forest strata,12,12,12,12,12,12

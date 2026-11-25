@@ -1,0 +1,14 @@
+band,cells,cells_differing_mask,max_abs_diff,cells_differing_value,cells_differing_over_1e-6,identical
+forest_share,14005,0,0.0,0,0,True
+forest_share_30,14005,0,0.0,0,0,True
+forest_share_not_assessable,14005,0,0.0,0,0,True
+forest_share_sun_both_sides,14005,0,0.0,0,0,True
+forest_share_no_exposure,14005,0,0.0,0,0,True
+exposure_mean,14005,0,2.4586915969848633e-07,1,0,False
+exposure_abs_mean,14005,0,2.4586915969848633e-07,1,0,False
+share_above_005,14005,0,0.0,0,0,True
+share_below_m005,14005,0,0.0,0,0,True
+exposure_mean_30,14005,0,2.60770320892334e-07,1,0,False
+exposure_abs_mean_30,14005,0,2.6263296604156494e-07,1,0,False
+availability,14005,0,0.07683432102203369,54,54,False
+nirv_level,14005,0,0.012957952916622162,54,54,False

@@ -1,0 +1,1776 @@
+[
+ {
+  "doi": "10.1002/2017GL072874",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Yamazaki",
+    "given": "Dai"
+   },
+   {
+    "family": "Ikeshima",
+    "given": "Daiki"
+   },
+   {
+    "family": "Tawatari",
+    "given": "Ryunosuke"
+   },
+   {
+    "family": "Yamaguchi",
+    "given": "Tomohiro"
+   },
+   {
+    "family": "O'Loughlin",
+    "given": "Fiachra"
+   },
+   {
+    "family": "Neal",
+    "given": "Jeffery C."
+   },
+   {
+    "family": "Sampson",
+    "given": "Christopher C."
+   },
+   {
+    "family": "Kanae",
+    "given": "Shinjiro"
+   },
+   {
+    "family": "Bates",
+    "given": "Paul D."
+   }
+  ],
+  "title": "A high‐accuracy map of global terrain elevations",
+  "container": "Geophysical Research Letters",
+  "volume": "44",
+  "issue": "11",
+  "page": "5844-5853",
+  "article_number": "",
+  "year": 2017
+ },
+ {
+  "doi": "10.1002/ece3.5155",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Veintimilla",
+    "given": "Dario"
+   },
+   {
+    "family": "Ngo Bieng",
+    "given": "Marie Ange"
+   },
+   {
+    "family": "Delgado",
+    "given": "Diego"
+   },
+   {
+    "family": "Vilchez‐Mendoza",
+    "given": "Sergio"
+   },
+   {
+    "family": "Zamora",
+    "given": "Nelson"
+   },
+   {
+    "family": "Finegan",
+    "given": "Bryan"
+   }
+  ],
+  "title": "Drivers of tropical rainforest composition and alpha diversity patterns over a 2,520 m altitudinal gradient",
+  "container": "Ecology and Evolution",
+  "volume": "9",
+  "issue": "10",
+  "page": "5720-5730",
+  "article_number": "",
+  "year": 2019
+ },
+ {
+  "doi": "10.1016/0034-4257(95)00083-D",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Privette",
+    "given": "J.L."
+   },
+   {
+    "family": "Fowler",
+    "given": "C."
+   },
+   {
+    "family": "Wick",
+    "given": "G.A."
+   },
+   {
+    "family": "Baldwin",
+    "given": "D."
+   },
+   {
+    "family": "Emery",
+    "given": "W.J."
+   }
+  ],
+  "title": "Effects of orbital drift on Advanced Very High Resolution Radiometer products: normalized difference vegetation index and sea surface temperature",
+  "container": "Remote Sensing of Environment",
+  "volume": "53",
+  "issue": "3",
+  "page": "164-171",
+  "article_number": "",
+  "year": 1995
+ },
+ {
+  "doi": "10.1016/S0034-4257(02)00096-2",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Huete",
+    "given": "A"
+   },
+   {
+    "family": "Didan",
+    "given": "K"
+   },
+   {
+    "family": "Miura",
+    "given": "T"
+   },
+   {
+    "family": "Rodriguez",
+    "given": "E.P"
+   },
+   {
+    "family": "Gao",
+    "given": "X"
+   },
+   {
+    "family": "Ferreira",
+    "given": "L.G"
+   }
+  ],
+  "title": "Overview of the radiometric and biophysical performance of the MODIS vegetation indices",
+  "container": "Remote Sensing of Environment",
+  "volume": "83",
+  "issue": "1-2",
+  "page": "195-213",
+  "article_number": "",
+  "year": 2002
+ },
+ {
+  "doi": "10.1016/j.isprsjprs.2014.09.006",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Nagol",
+    "given": "Jyoteshwar R."
+   },
+   {
+    "family": "Sexton",
+    "given": "Joseph O."
+   },
+   {
+    "family": "Kim",
+    "given": "Do-Hyung"
+   },
+   {
+    "family": "Anand",
+    "given": "Anupam"
+   },
+   {
+    "family": "Morton",
+    "given": "Douglas"
+   },
+   {
+    "family": "Vermote",
+    "given": "Eric"
+   },
+   {
+    "family": "Townshend",
+    "given": "John R."
+   }
+  ],
+  "title": "Bidirectional effects in Landsat reflectance estimates: is there a problem to solve?",
+  "container": "ISPRS Journal of Photogrammetry and Remote Sensing",
+  "volume": "103",
+  "issue": "",
+  "page": "129-135",
+  "article_number": "",
+  "year": 2015
+ },
+ {
+  "doi": "10.1016/j.rse.2013.05.013",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Tan",
+    "given": "Bin"
+   },
+   {
+    "family": "Masek",
+    "given": "Jeffrey G."
+   },
+   {
+    "family": "Wolfe",
+    "given": "Robert"
+   },
+   {
+    "family": "Gao",
+    "given": "Feng"
+   },
+   {
+    "family": "Huang",
+    "given": "Chengquan"
+   },
+   {
+    "family": "Vermote",
+    "given": "Eric F."
+   },
+   {
+    "family": "Sexton",
+    "given": "Joseph O."
+   },
+   {
+    "family": "Ederer",
+    "given": "Greg"
+   }
+  ],
+  "title": "Improved forest change detection with terrain illumination corrected Landsat images",
+  "container": "Remote Sensing of Environment",
+  "volume": "136",
+  "issue": "",
+  "page": "469-483",
+  "article_number": "",
+  "year": 2013
+ },
+ {
+  "doi": "10.1016/j.rse.2016.08.022",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Zhang",
+    "given": "H.K."
+   },
+   {
+    "family": "Roy",
+    "given": "D.P."
+   }
+  ],
+  "title": "Landsat 5 Thematic Mapper reflectance and NDVI 27-year time series inconsistencies due to satellite orbit change",
+  "container": "Remote Sensing of Environment",
+  "volume": "186",
+  "issue": "",
+  "page": "217-233",
+  "article_number": "",
+  "year": 2016
+ },
+ {
+  "doi": "10.1016/j.rse.2019.111225",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Hurni",
+    "given": "Kaspar"
+   },
+   {
+    "family": "Van Den Hoek",
+    "given": "Jamon"
+   },
+   {
+    "family": "Fox",
+    "given": "Jefferson"
+   }
+  ],
+  "title": "Assessing the spatial, spectral, and temporal consistency of topographically corrected Landsat time series composites across the mountainous forests of Nepal",
+  "container": "Remote Sensing of Environment",
+  "volume": "231",
+  "issue": "",
+  "page": "111225",
+  "article_number": "111225",
+  "year": 2019
+ },
+ {
+  "doi": "10.1016/j.rse.2020.111701",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Roy",
+    "given": "David P."
+   },
+   {
+    "family": "Li",
+    "given": "Zhongbin"
+   },
+   {
+    "family": "Zhang",
+    "given": "Hankui K."
+   },
+   {
+    "family": "Huang",
+    "given": "Haiyan"
+   }
+  ],
+  "title": "A conterminous United States analysis of the impact of Landsat 5 orbit drift on the temporal consistency of Landsat 5 Thematic Mapper data",
+  "container": "Remote Sensing of Environment",
+  "volume": "240",
+  "issue": "",
+  "page": "111701",
+  "article_number": "111701",
+  "year": 2020
+ },
+ {
+  "doi": "10.1016/j.srs.2021.100026",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Qiu",
+    "given": "Shi"
+   },
+   {
+    "family": "Zhu",
+    "given": "Zhe"
+   },
+   {
+    "family": "Shang",
+    "given": "Rong"
+   },
+   {
+    "family": "Crawford",
+    "given": "Christopher J."
+   }
+  ],
+  "title": "Can Landsat 7 preserve its science capability with a drifting orbit?",
+  "container": "Science of Remote Sensing",
+  "volume": "4",
+  "issue": "",
+  "page": "100026",
+  "article_number": "100026",
+  "year": 2021
+ },
+ {
+  "doi": "10.1016/j.srs.2023.100116",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Feng",
+    "given": "Shunan"
+   },
+   {
+    "family": "Wehrlé",
+    "given": "Adrien"
+   },
+   {
+    "family": "Cook",
+    "given": "Joseph Mitchell"
+   },
+   {
+    "family": "Anesio",
+    "given": "Alexandre Magno"
+   },
+   {
+    "family": "Box",
+    "given": "Jason Eric"
+   },
+   {
+    "family": "Benning",
+    "given": "Liane G."
+   },
+   {
+    "family": "Tranter",
+    "given": "Martyn"
+   }
+  ],
+  "title": "The apparent effect of orbital drift on time series of MODIS MOD10A1 albedo on the Greenland ice sheet",
+  "container": "Science of Remote Sensing",
+  "volume": "9",
+  "issue": "",
+  "page": "100116",
+  "article_number": "100116",
+  "year": 2024
+ },
+ {
+  "doi": "10.1029/1998JD200106",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Gutman",
+    "given": "Garik G."
+   }
+  ],
+  "title": "On the use of long-term global data of land reflectances and vegetation indices derived from the Advanced Very High Resolution Radiometer",
+  "container": "Journal of Geophysical Research: Atmospheres",
+  "volume": "104",
+  "issue": "D6",
+  "page": "6241-6255",
+  "article_number": "",
+  "year": 1999
+ },
+ {
+  "doi": "10.1029/2024GL113327",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Xie",
+    "given": "Jiangliu"
+   },
+   {
+    "family": "Yan",
+    "given": "Xinyu"
+   },
+   {
+    "family": "Chen",
+    "given": "Rui"
+   },
+   {
+    "family": "Yang",
+    "given": "Yajie"
+   },
+   {
+    "family": "Cao",
+    "given": "Yungang"
+   },
+   {
+    "family": "Jian",
+    "given": "Yi"
+   },
+   {
+    "family": "Yin",
+    "given": "Gaofei"
+   }
+  ],
+  "title": "Microclimate driven grassland greenness asymmetry between west- and east-facing slopes on the Tibetan Plateau",
+  "container": "Geophysical Research Letters",
+  "volume": "52",
+  "issue": "2",
+  "page": "",
+  "article_number": "e2024GL113327",
+  "year": 2025
+ },
+ {
+  "doi": "10.1038/s41558-024-02177-x",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Choler",
+    "given": "Philippe"
+   },
+   {
+    "family": "Bayle",
+    "given": "Arthur"
+   },
+   {
+    "family": "Fort",
+    "given": "Noémie"
+   },
+   {
+    "family": "Gascoin",
+    "given": "Simon"
+   }
+  ],
+  "title": "Waning snowfields have transformed into hotspots of greening within the alpine zone",
+  "container": "Nature Climate Change",
+  "volume": "15",
+  "issue": "1",
+  "page": "80-85",
+  "article_number": "",
+  "year": 2025
+ },
+ {
+  "doi": "10.1038/s41597-022-01256-y",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Snethlage",
+    "given": "Mark A."
+   },
+   {
+    "family": "Geschke",
+    "given": "Jonas"
+   },
+   {
+    "family": "Ranipeta",
+    "given": "Ajay"
+   },
+   {
+    "family": "Jetz",
+    "given": "Walter"
+   },
+   {
+    "family": "Yoccoz",
+    "given": "Nigel G."
+   },
+   {
+    "family": "Körner",
+    "given": "Christian"
+   },
+   {
+    "family": "Spehn",
+    "given": "Eva M."
+   },
+   {
+    "family": "Fischer",
+    "given": "Markus"
+   },
+   {
+    "family": "Urbach",
+    "given": "Davnah"
+   }
+  ],
+  "title": "A hierarchical inventory of the world’s mountains for global comparative mountain science",
+  "container": "Scientific Data",
+  "volume": "9",
+  "issue": "1",
+  "page": "",
+  "article_number": "149",
+  "year": 2022
+ },
+ {
+  "doi": "10.1080/01431160500168686",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Tucker",
+    "given": "Compton J."
+   },
+   {
+    "family": "Pinzon",
+    "given": "Jorge E."
+   },
+   {
+    "family": "Brown",
+    "given": "Molly E."
+   },
+   {
+    "family": "Slayback",
+    "given": "Daniel A."
+   },
+   {
+    "family": "Pak",
+    "given": "Edwin W."
+   },
+   {
+    "family": "Mahoney",
+    "given": "Robert"
+   },
+   {
+    "family": "Vermote",
+    "given": "Eric F."
+   },
+   {
+    "family": "El Saleous",
+    "given": "Nazmi"
+   }
+  ],
+  "title": "An extended AVHRR 8‐km NDVI dataset compatible with MODIS and SPOT vegetation NDVI data",
+  "container": "International Journal of Remote Sensing",
+  "volume": "26",
+  "issue": "20",
+  "page": "4485-4498",
+  "article_number": "",
+  "year": 2005
+ },
+ {
+  "doi": "10.1080/01621459.1968.10480934",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Sen",
+    "given": "Pranab Kumar"
+   }
+  ],
+  "title": "Estimates of the regression coefficient based on Kendall's tau",
+  "container": "Journal of the American Statistical Association",
+  "volume": "63",
+  "issue": "324",
+  "page": "1379-1389",
+  "article_number": "",
+  "year": 1968
+ },
+ {
+  "doi": "10.1093/biosci/bix014",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Dinerstein",
+    "given": "Eric"
+   },
+   {
+    "family": "Olson",
+    "given": "David"
+   },
+   {
+    "family": "Joshi",
+    "given": "Anup"
+   },
+   {
+    "family": "Vynne",
+    "given": "Carly"
+   },
+   {
+    "family": "Burgess",
+    "given": "Neil D."
+   },
+   {
+    "family": "Wikramanayake",
+    "given": "Eric"
+   },
+   {
+    "family": "Hahn",
+    "given": "Nathan"
+   },
+   {
+    "family": "Palminteri",
+    "given": "Suzanne"
+   },
+   {
+    "family": "Hedao",
+    "given": "Prashant"
+   },
+   {
+    "family": "Noss",
+    "given": "Reed"
+   },
+   {
+    "family": "Hansen",
+    "given": "Matt"
+   },
+   {
+    "family": "Locke",
+    "given": "Harvey"
+   },
+   {
+    "family": "Ellis",
+    "given": "Erle C"
+   },
+   {
+    "family": "Jones",
+    "given": "Benjamin"
+   },
+   {
+    "family": "Barber",
+    "given": "Charles Victor"
+   },
+   {
+    "family": "Hayes",
+    "given": "Randy"
+   },
+   {
+    "family": "Kormos",
+    "given": "Cyril"
+   },
+   {
+    "family": "Martin",
+    "given": "Vance"
+   },
+   {
+    "family": "Crist",
+    "given": "Eileen"
+   },
+   {
+    "family": "Sechrest",
+    "given": "Wes"
+   },
+   {
+    "family": "Price",
+    "given": "Lori"
+   },
+   {
+    "family": "Baillie",
+    "given": "Jonathan E. M."
+   },
+   {
+    "family": "Weeden",
+    "given": "Don"
+   },
+   {
+    "family": "Suckling",
+    "given": "Kierán"
+   },
+   {
+    "family": "Davis",
+    "given": "Crystal"
+   },
+   {
+    "family": "Sizer",
+    "given": "Nigel"
+   },
+   {
+    "family": "Moore",
+    "given": "Rebecca"
+   },
+   {
+    "family": "Thau",
+    "given": "David"
+   },
+   {
+    "family": "Birch",
+    "given": "Tanya"
+   },
+   {
+    "family": "Potapov",
+    "given": "Peter"
+   },
+   {
+    "family": "Turubanova",
+    "given": "Svetlana"
+   },
+   {
+    "family": "Tyukavina",
+    "given": "Alexandra"
+   },
+   {
+    "family": "de Souza",
+    "given": "Nadia"
+   },
+   {
+    "family": "Pintea",
+    "given": "Lilian"
+   },
+   {
+    "family": "Brito",
+    "given": "José C."
+   },
+   {
+    "family": "Llewellyn",
+    "given": "Othman A."
+   },
+   {
+    "family": "Miller",
+    "given": "Anthony G."
+   },
+   {
+    "family": "Patzelt",
+    "given": "Annette"
+   },
+   {
+    "family": "Ghazanfar",
+    "given": "Shahina A."
+   },
+   {
+    "family": "Timberlake",
+    "given": "Jonathan"
+   },
+   {
+    "family": "Klöser",
+    "given": "Heinz"
+   },
+   {
+    "family": "Shennan-Farpón",
+    "given": "Yara"
+   },
+   {
+    "family": "Kindt",
+    "given": "Roeland"
+   },
+   {
+    "family": "Lillesø",
+    "given": "Jens-Peter Barnekow"
+   },
+   {
+    "family": "van Breugel",
+    "given": "Paulo"
+   },
+   {
+    "family": "Graudal",
+    "given": "Lars"
+   },
+   {
+    "family": "Voge",
+    "given": "Maianna"
+   },
+   {
+    "family": "Al-Shammari",
+    "given": "Khalaf F."
+   },
+   {
+    "family": "Saleem",
+    "given": "Muhammad"
+   }
+  ],
+  "title": "An ecoregion-based approach to protecting half the terrestrial realm",
+  "container": "BioScience",
+  "volume": "67",
+  "issue": "6",
+  "page": "534-545",
+  "article_number": "",
+  "year": 2017
+ },
+ {
+  "doi": "10.1109/36.885205",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Kaufmann",
+    "given": "R.K."
+   },
+   {
+    "family": "Zhou",
+    "given": "L."
+   },
+   {
+    "family": "Knyazikhin",
+    "given": "Y."
+   },
+   {
+    "family": "Shabanov",
+    "given": "N.V."
+   },
+   {
+    "family": "Myneni",
+    "given": "R.B."
+   },
+   {
+    "family": "Tucker",
+    "given": "C.J."
+   }
+  ],
+  "title": "Effect of orbital drift and sensor changes on the time series of AVHRR vegetation index data",
+  "container": "IEEE Transactions on Geoscience and Remote Sensing",
+  "volume": "38",
+  "issue": "6",
+  "page": "2584-2597",
+  "article_number": "",
+  "year": 2000
+ },
+ {
+  "doi": "10.1109/TGRS.2005.852480",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Soenen",
+    "given": "S.A."
+   },
+   {
+    "family": "Peddle",
+    "given": "D.R."
+   },
+   {
+    "family": "Coburn",
+    "given": "C.A."
+   }
+  ],
+  "title": "SCS+C: a modified sun-canopy-sensor topographic correction in forested terrain",
+  "container": "IEEE Transactions on Geoscience and Remote Sensing",
+  "volume": "43",
+  "issue": "9",
+  "page": "2148-2159",
+  "article_number": "",
+  "year": 2005
+ },
+ {
+  "doi": "10.1109/TGRS.2015.2480684",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Zhang",
+    "given": "Hankui K."
+   },
+   {
+    "family": "Roy",
+    "given": "David P."
+   },
+   {
+    "family": "Kovalskyy",
+    "given": "Valeriy"
+   }
+  ],
+  "title": "Optimal solar geometry definition for global long-term Landsat time-series bidirectional reflectance normalization",
+  "container": "IEEE Transactions on Geoscience and Remote Sensing",
+  "volume": "54",
+  "issue": "3",
+  "page": "1410-1418",
+  "article_number": "",
+  "year": 2016
+ },
+ {
+  "doi": "10.1111/gcb.16353",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Kim",
+    "given": "Hankyu"
+   },
+   {
+    "family": "McComb",
+    "given": "Brenda C."
+   },
+   {
+    "family": "Frey",
+    "given": "Sarah J. K."
+   },
+   {
+    "family": "Bell",
+    "given": "David M."
+   },
+   {
+    "family": "Betts",
+    "given": "Matthew G."
+   }
+  ],
+  "title": "Forest microclimate and composition mediate long‐term trends of breeding bird populations",
+  "container": "Global Change Biology",
+  "volume": "28",
+  "issue": "21",
+  "page": "6180-6193",
+  "article_number": "",
+  "year": 2022
+ },
+ {
+  "doi": "10.1111/gcb.70968",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Bayle",
+    "given": "Arthur"
+   }
+  ],
+  "title": "Satellite remote sensing of alpine vegetation dynamics: challenges and perspectives",
+  "container": "Global Change Biology",
+  "volume": "32",
+  "issue": "6",
+  "page": "",
+  "article_number": "e70968",
+  "year": 2026
+ },
+ {
+  "doi": "10.1126/sciadv.1602244",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Badgley",
+    "given": "Grayson"
+   },
+   {
+    "family": "Field",
+    "given": "Christopher B."
+   },
+   {
+    "family": "Berry",
+    "given": "Joseph A."
+   }
+  ],
+  "title": "Canopy near-infrared reflectance and terrestrial photosynthesis",
+  "container": "Science Advances",
+  "volume": "3",
+  "issue": "3",
+  "page": "",
+  "article_number": "e1602244",
+  "year": 2017
+ },
+ {
+  "doi": "10.1126/science.1244693",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Hansen",
+    "given": "M. C."
+   },
+   {
+    "family": "Potapov",
+    "given": "P. V."
+   },
+   {
+    "family": "Moore",
+    "given": "R."
+   },
+   {
+    "family": "Hancher",
+    "given": "M."
+   },
+   {
+    "family": "Turubanova",
+    "given": "S. A."
+   },
+   {
+    "family": "Tyukavina",
+    "given": "A."
+   },
+   {
+    "family": "Thau",
+    "given": "D."
+   },
+   {
+    "family": "Stehman",
+    "given": "S. V."
+   },
+   {
+    "family": "Goetz",
+    "given": "S. J."
+   },
+   {
+    "family": "Loveland",
+    "given": "T. R."
+   },
+   {
+    "family": "Kommareddy",
+    "given": "A."
+   },
+   {
+    "family": "Egorov",
+    "given": "A."
+   },
+   {
+    "family": "Chini",
+    "given": "L."
+   },
+   {
+    "family": "Justice",
+    "given": "C. O."
+   },
+   {
+    "family": "Townshend",
+    "given": "J. R. G."
+   }
+  ],
+  "title": "High-resolution global maps of 21st-century forest cover change",
+  "container": "Science",
+  "volume": "342",
+  "issue": "6160",
+  "page": "850-853",
+  "article_number": "",
+  "year": 2013
+ },
+ {
+  "doi": "10.1177/0959683609355178",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Valsecchi",
+    "given": "Verushka"
+   },
+   {
+    "family": "Carraro",
+    "given": "Gabriele"
+   },
+   {
+    "family": "Conedera",
+    "given": "Marco"
+   },
+   {
+    "family": "Tinner",
+    "given": "Willy"
+   }
+  ],
+  "title": "Late-Holocene vegetation and land-use dynamics in the Southern Alps (Switzerland) as a basis for nature protection and forest management",
+  "container": "The Holocene",
+  "volume": "20",
+  "issue": "4",
+  "page": "483-495",
+  "article_number": "",
+  "year": 2010
+ },
+ {
+  "doi": "10.1371/journal.pone.0047128",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Homeier",
+    "given": "Jürgen"
+   },
+   {
+    "family": "Hertel",
+    "given": "Dietrich"
+   },
+   {
+    "family": "Camenzind",
+    "given": "Tessa"
+   },
+   {
+    "family": "Cumbicus",
+    "given": "Nixon L."
+   },
+   {
+    "family": "Maraun",
+    "given": "Mark"
+   },
+   {
+    "family": "Martinson",
+    "given": "Guntars O."
+   },
+   {
+    "family": "Poma",
+    "given": "L. Nohemy"
+   },
+   {
+    "family": "Rillig",
+    "given": "Matthias C."
+   },
+   {
+    "family": "Sandmann",
+    "given": "Dorothee"
+   },
+   {
+    "family": "Scheu",
+    "given": "Stefan"
+   },
+   {
+    "family": "Veldkamp",
+    "given": "Edzo"
+   },
+   {
+    "family": "Wilcke",
+    "given": "Wolfgang"
+   },
+   {
+    "family": "Wullaert",
+    "given": "Hans"
+   },
+   {
+    "family": "Leuschner",
+    "given": "Christoph"
+   }
+  ],
+  "title": "Tropical Andean forests are highly susceptible to nutrient inputs - rapid effects of experimental N and P addition to an Ecuadorian montane forest",
+  "container": "PLoS ONE",
+  "volume": "7",
+  "issue": "10",
+  "page": "e47128",
+  "article_number": "",
+  "year": 2012
+ },
+ {
+  "doi": "10.1659/mrd.0893",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Måren",
+    "given": "Inger Elisabeth"
+   },
+   {
+    "family": "Vetaas",
+    "given": "Ole Reidar"
+   }
+  ],
+  "title": "Does regulated land use allow regeneration of keystone forest species in the Annapurna Conservation Area, Central Himalaya",
+  "container": "Mountain Research and Development",
+  "volume": "27",
+  "issue": "4",
+  "page": "345-351",
+  "article_number": "",
+  "year": 2007
+ },
+ {
+  "doi": "10.3389/fenvs.2024.1448648",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Muhammad",
+    "given": "Bilal"
+   },
+   {
+    "family": "Rehman",
+    "given": "Arif U. R."
+   },
+   {
+    "family": "Mumtaz",
+    "given": "Faisal"
+   },
+   {
+    "family": "Qun",
+    "given": "Yin"
+   },
+   {
+    "family": "Zhongkui",
+    "given": "Jia"
+   }
+  ],
+  "title": "Estimation of above-ground biomass in dry temperate forests using Sentinel-2 data and random forest: a case study of the Swat area of Pakistan",
+  "container": "Frontiers in Environmental Science",
+  "volume": "12",
+  "issue": "",
+  "page": "",
+  "article_number": "1448648",
+  "year": 2024
+ },
+ {
+  "doi": "10.3390/f5020269",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Matsuura",
+    "given": "Toshiya"
+   },
+   {
+    "family": "Sugimura",
+    "given": "Ken"
+   },
+   {
+    "family": "Miyamoto",
+    "given": "Asako"
+   },
+   {
+    "family": "Tanaka",
+    "given": "Hiroshi"
+   },
+   {
+    "family": "Tanaka",
+    "given": "Nobuhiko"
+   }
+  ],
+  "title": "Spatial characteristics of edible wild fern harvesting in mountainous villages in northeastern Japan using GPS tracks",
+  "container": "Forests",
+  "volume": "5",
+  "issue": "2",
+  "page": "269-286",
+  "article_number": "",
+  "year": 2014
+ },
+ {
+  "doi": "10.3390/plants14101534",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Muhammad",
+    "given": "Bilal"
+   },
+   {
+    "family": "Hayat",
+    "given": "Umer"
+   },
+   {
+    "family": "Gopakumar",
+    "given": "Lakshmi"
+   },
+   {
+    "family": "Xiong",
+    "given": "Shuangjiang"
+   },
+   {
+    "family": "Ali",
+    "given": "Jamshid"
+   },
+   {
+    "family": "Badshah",
+    "given": "Muhammad Tariq"
+   },
+   {
+    "family": "Ullah",
+    "given": "Saif"
+   },
+   {
+    "family": "Rehman",
+    "given": "Arif UR"
+   },
+   {
+    "family": "Yin",
+    "given": "Qun"
+   },
+   {
+    "family": "Jia",
+    "given": "Zhongkui"
+   }
+  ],
+  "title": "Altitudinal variations in coniferous vegetation and soil carbon storage in Kalam temperate forest, Pakistan",
+  "container": "Plants",
+  "volume": "14",
+  "issue": "10",
+  "page": "1534",
+  "article_number": "",
+  "year": 2025
+ },
+ {
+  "doi": "10.3390/rs12020211",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Martín-Ortega",
+    "given": "Pablo"
+   },
+   {
+    "family": "García-Montero",
+    "given": "Luis Gonzaga"
+   },
+   {
+    "family": "Sibelet",
+    "given": "Nicole"
+   }
+  ],
+  "title": "Temporal patterns in illumination conditions and its effect on vegetation indices using Landsat on Google Earth Engine",
+  "container": "Remote Sensing",
+  "volume": "12",
+  "issue": "2",
+  "page": "211",
+  "article_number": "",
+  "year": 2020
+ },
+ {
+  "doi": "10.3390/rs12142290",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Chen",
+    "given": "Rui"
+   },
+   {
+    "family": "Yin",
+    "given": "Gaofei"
+   },
+   {
+    "family": "Liu",
+    "given": "Guoxiang"
+   },
+   {
+    "family": "Li",
+    "given": "Jing"
+   },
+   {
+    "family": "Verger",
+    "given": "Aleixandre"
+   }
+  ],
+  "title": "Evaluation and normalization of topographic effects on vegetation indices",
+  "container": "Remote Sensing",
+  "volume": "12",
+  "issue": "14",
+  "page": "2290",
+  "article_number": "",
+  "year": 2020
+ },
+ {
+  "doi": "10.3390/rs6076680",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Nagol",
+    "given": "Jyoteshwar"
+   },
+   {
+    "family": "Vermote",
+    "given": "Eric"
+   },
+   {
+    "family": "Prince",
+    "given": "Stephen"
+   }
+  ],
+  "title": "Quantification of impact of orbital drift on inter-annual trends in AVHRR NDVI data",
+  "container": "Remote Sensing",
+  "volume": "6",
+  "issue": "7",
+  "page": "6680-6687",
+  "article_number": "",
+  "year": 2014
+ },
+ {
+  "doi": "10.4067/S0717-66432013000200003",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Teillier",
+    "given": "Sebastián"
+   },
+   {
+    "family": "Macaya-Berti",
+    "given": "Jorge"
+   },
+   {
+    "family": "Bonnemaison",
+    "given": "Catherinne"
+   },
+   {
+    "family": "Marticorena",
+    "given": "Alicia"
+   }
+  ],
+  "title": "Contribución al conocimiento de la flora vascular de la Reserva Biológica Huilo Huilo, Región de Los Ríos, Chile",
+  "container": "Gayana. Botánica",
+  "volume": "70",
+  "issue": "2",
+  "page": "195-235",
+  "article_number": "",
+  "year": 2013
+ },
+ {
+  "doi": "10.5194/tc-18-5259-2024",
+  "kind": "article",
+  "authors": [
+   {
+    "family": "Gök",
+    "given": "Deniz Tobias"
+   },
+   {
+    "family": "Scherler",
+    "given": "Dirk"
+   },
+   {
+    "family": "Wulf",
+    "given": "Hendrik"
+   }
+  ],
+  "title": "Land surface temperature trends derived from Landsat imagery in the Swiss Alps",
+  "container": "The Cryosphere",
+  "volume": "18",
+  "issue": "11",
+  "page": "5259-5276",
+  "article_number": "",
+  "year": 2024
+ },
+ {
+  "doi": "10.1017/9781009325844.022",
+  "kind": "chapter",
+  "year": 2022,
+  "authors": [
+   {
+    "family": "Adler",
+    "given": "C."
+   },
+   {
+    "family": "Wester",
+    "given": "P."
+   },
+   {
+    "family": "Bhatt",
+    "given": "I."
+   },
+   {
+    "family": "Huggel",
+    "given": "C."
+   },
+   {
+    "family": "Insarov",
+    "given": "G.E."
+   },
+   {
+    "family": "Morecroft",
+    "given": "M.D."
+   },
+   {
+    "family": "Muccione",
+    "given": "V."
+   },
+   {
+    "family": "Prakash",
+    "given": "A."
+   }
+  ],
+  "editors": [
+   {
+    "family": "Pörtner",
+    "given": "H.-O."
+   },
+   {
+    "family": "Roberts",
+    "given": "D.C."
+   },
+   {
+    "family": "Tignor",
+    "given": "M."
+   },
+   {
+    "family": "Poloczanska",
+    "given": "E.S."
+   },
+   {
+    "family": "Mintenbeck",
+    "given": "K."
+   },
+   {
+    "family": "Alegría",
+    "given": "A."
+   },
+   {
+    "family": "Craig",
+    "given": "M."
+   },
+   {
+    "family": "Langsdorf",
+    "given": "S."
+   },
+   {
+    "family": "Löschke",
+    "given": "S."
+   },
+   {
+    "family": "Möller",
+    "given": "V."
+   },
+   {
+    "family": "Okem",
+    "given": "A."
+   },
+   {
+    "family": "Rama",
+    "given": "B."
+   }
+  ],
+  "title": "Cross-Chapter Paper 5: Mountains",
+  "container": "Climate Change 2022: Impacts, Adaptation and Vulnerability. Contribution of Working Group II to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change",
+  "publisher": "Cambridge University Press, Cambridge, UK and New York, NY, USA",
+  "page": "2273-2318"
+ },
+ {
+  "doi": "10.5067/MODIS/MOD13A3.061",
+  "kind": "dataset",
+  "year": 2021,
+  "authors": [
+   {
+    "family": "Didan",
+    "given": "K."
+   }
+  ],
+  "title": "MODIS/Terra Vegetation Indices Monthly L3 Global 1km SIN Grid V061",
+  "publisher": "NASA Land Processes Distributed Active Archive Center"
+ },
+ {
+  "doi": "10.5270/ESA-c5d3d65",
+  "kind": "dataset",
+  "year": 2022,
+  "authors": [
+   {
+    "family": "European Space Agency",
+    "given": ""
+   }
+  ],
+  "title": "Copernicus DEM",
+  "publisher": ""
+ },
+ {
+  "doi": "10.6073/pasta/dc4be3db15934e0e5eb4820f56e5d569",
+  "kind": "dataset",
+  "year": 2025,
+  "authors": [
+   {
+    "family": "Franklin",
+    "given": "J.F."
+   },
+   {
+    "family": "Bell",
+    "given": "D.M."
+   },
+   {
+    "family": "Remillard",
+    "given": "S.M."
+   },
+   {
+    "family": "Pabst",
+    "given": "R.J."
+   },
+   {
+    "family": "Bluhm",
+    "given": "A."
+   },
+   {
+    "family": "Powers",
+    "given": "M."
+   }
+  ],
+  "title": "Long-term growth, mortality and regeneration of trees in permanent vegetation plots in the Pacific Northwest, 1910 to present",
+  "publisher": "Environmental Data Initiative"
+ },
+ {
+  "doi": "10.5281/zenodo.7254221",
+  "kind": "dataset",
+  "year": 2022,
+  "version": "v200",
+  "authors": [
+   {
+    "family": "Zanaga",
+    "given": "D."
+   },
+   {
+    "family": "Van De Kerchove",
+    "given": "R."
+   },
+   {
+    "family": "Daems",
+    "given": "D."
+   },
+   {
+    "family": "De Keersmaecker",
+    "given": "W."
+   },
+   {
+    "family": "Brockmann",
+    "given": "C."
+   },
+   {
+    "family": "Kirches",
+    "given": "G."
+   },
+   {
+    "family": "Wevers",
+    "given": "J."
+   },
+   {
+    "family": "Cartus",
+    "given": "O."
+   },
+   {
+    "family": "Santoro",
+    "given": "M."
+   },
+   {
+    "family": "Fritz",
+    "given": "S."
+   },
+   {
+    "family": "Lesiv",
+    "given": "M."
+   },
+   {
+    "family": "Herold",
+    "given": "M."
+   },
+   {
+    "family": "Tsendbazar",
+    "given": "N.-E."
+   },
+   {
+    "family": "Xu",
+    "given": "P."
+   },
+   {
+    "family": "Ramoino",
+    "given": "F."
+   },
+   {
+    "family": "Arino",
+    "given": "O."
+   }
+  ],
+  "title": "ESA WorldCover 10 m 2021 v200",
+  "publisher": "Zenodo"
+ },
+ {
+  "doi": "10.5281/zenodo.24195255",
+  "kind": "software",
+  "year": 2026,
+  "version": "0.1.0",
+  "authors": [
+   {
+    "family": "Mehmood",
+    "given": "K."
+   }
+  ],
+  "title": "topocorr: terrain illumination correction and illumination-artefact tests for Landsat time series in Google Earth Engine",
+  "publisher": "Zenodo"
+ },
+ {
+  "doi": "10.5281/zenodo.24241081",
+  "kind": "software",
+  "year": 2026,
+  "version": "0.2.1",
+  "authors": [
+   {
+    "family": "Mehmood",
+    "given": "K."
+   }
+  ],
+  "title": "eofigs: analysis-aware, publication-ready figures for Earth observation research",
+  "publisher": "Zenodo"
+ },
+ {
+  "doi": "",
+  "kind": "article",
+  "year": 1993,
+  "authors": [
+   {
+    "family": "Rose",
+    "given": "A.B."
+   },
+   {
+    "family": "Pekelharing",
+    "given": "C.J."
+   },
+   {
+    "family": "Platt",
+    "given": "K.H."
+   },
+   {
+    "family": "Woolmore",
+    "given": "C.B."
+   }
+  ],
+  "title": "Impact of invading brushtail possum populations on mixed beech-broadleaved forests, South Westland, New Zealand",
+  "container": "New Zealand Journal of Ecology",
+  "volume": "17",
+  "page": "19-28"
+ },
+ {
+  "doi": "10.5066/P9IAXOVV",
+  "kind": "dataset",
+  "year": 2020,
+  "authors": [
+   {
+    "family": "Earth Resources Observation and Science Center",
+    "given": ""
+   }
+  ],
+  "title": "Landsat 4-5 Thematic Mapper Level-2, Collection 2",
+  "publisher": "U.S. Geological Survey",
+  "verified": "DataCite 2026-11-25"
+ },
+ {
+  "doi": "10.5066/P9C7I13B",
+  "kind": "dataset",
+  "year": 2020,
+  "authors": [
+   {
+    "family": "Earth Resources Observation and Science Center",
+    "given": ""
+   }
+  ],
+  "title": "Landsat 7 Enhanced Thematic Mapper Plus Level-2, Collection 2",
+  "publisher": "U.S. Geological Survey",
+  "verified": "DataCite 2026-11-25"
+ },
+ {
+  "doi": "10.5066/P9OGBGM6",
+  "kind": "dataset",
+  "year": 2020,
+  "authors": [
+   {
+    "family": "Earth Resources Observation and Science Center",
+    "given": ""
+   }
+  ],
+  "title": "Landsat 8-9 Operational Land Imager / Thermal Infrared Sensor Level-2, Collection 2",
+  "publisher": "U.S. Geological Survey",
+  "verified": "DataCite 2026-11-25"
+ },
+ {
+  "doi": "10.48601/earthenv-t9k2-1407",
+  "kind": "dataset",
+  "year": 2022,
+  "version": "v2.0",
+  "authors": [
+   {
+    "family": "Snethlage",
+    "given": "Mark A."
+   },
+   {
+    "family": "Geschke",
+    "given": "Jonas"
+   },
+   {
+    "family": "Spehn",
+    "given": "Eva M."
+   },
+   {
+    "family": "Ranipeta",
+    "given": "Ajay"
+   },
+   {
+    "family": "Yoccoz",
+    "given": "Nigel G."
+   },
+   {
+    "family": "Körner",
+    "given": "Christian"
+   },
+   {
+    "family": "Jetz",
+    "given": "Walter"
+   },
+   {
+    "family": "Fischer",
+    "given": "Markus"
+   },
+   {
+    "family": "Urbach",
+    "given": "Davnah"
+   }
+  ],
+  "title": "GMBA Mountain Inventory v2",
+  "publisher": "GMBA-EarthEnv",
+  "verified": "DataCite 2026-11-25 (registry spells Yoccoz as 'Yocco')"
+ }
+]

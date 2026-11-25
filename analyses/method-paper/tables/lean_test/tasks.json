@@ -1,0 +1,34 @@
+{
+ "drift_leantest_a_current": {
+  "id": "I5V2FXI4RITBZYMKKUPZQCRO",
+  "submitted": "2026-11-14 14:27:18",
+  "export": "drift_leantest_a_current",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.007983812226189508
+ },
+ "drift_leantest_a_index": {
+  "id": "LIYJU6T5MSRJTJGXQ4NUCBO3",
+  "submitted": "2026-11-14 14:28:10",
+  "export": "drift_leantest_a_index",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.008642067379421659
+ },
+ "drift_leantest_a_gmba": {
+  "id": "IN7ZLRVNV4SBXEX5G4IHWWST",
+  "submitted": "2026-11-14 14:40:49",
+  "export": "drift_leantest_a_gmba",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.009401986863878038
+ },
+ "drift_leantest_a_lean": {
+  "id": "UCAM4AQXLBA4AFQ5UJLRO3B7",
+  "submitted": "2026-11-14 14:44:19",
+  "export": "drift_leantest_a_lean",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.010171993043687608
+ }
+}

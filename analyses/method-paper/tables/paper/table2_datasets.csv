@@ -1,0 +1,13 @@
+dataset,identifier,resolution,period,use,licence
+Landsat 5 TM and Landsat 7 ETM+ Collection 2 Level 2 surface reflectance,"LANDSAT/LT05/C02/T1_L2, LANDSAT/LE07/C02/T1_L2",30 m,1990-2012,Point time series at the nine tiles; drift-trend maps (topocorr diagnose),"USGS, public domain"
+Landsat 8-9 OLI Collection 2 Level 2 surface reflectance,"LANDSAT/LC08/C02/T1_L2, LANDSAT/LC09/C02/T1_L2",30 m,2013-2025,Drift-free reference at the tiles (illumination by year),"USGS, public domain"
+Landsat 5 scene metadata,"LANDSAT/LT05/C02/T1_L2 (scene centre time, sun angles)",per scene,1990-2011,Overpass time per WRS-2 path/row: drift strength and availability,"USGS, public domain"
+WRS-2 descending path/row polygons,USGS WRS-2,vector,-,Path/row of each map pixel,"USGS, public domain"
+Copernicus DEM GLO-30,COPERNICUS/DEM/GLO30_2024_1 (tiles); AWS open data (TV010 stands),30 m,2011-2015,"Slope, aspect and illumination at the tiles; stand exposure (supplement)",Copernicus DEM licence (free)
+MERIT DEM v1.0.3,MERIT/DEM/v1_0_3,90 m,-,Slope and aspect for the exposure map,CC BY-NC 4.0 / ODbL 1.0
+Global Forest Change v1.13,UMD/hansen/global_forest_change_2025_v1_13,30 m,2000-2025,Tree cover 2000 (forest >= 10 % and >= 30 %); loss (stable forest),CC BY 4.0
+ESA WorldCover v200,ESA/WorldCover/v200/2021,10 m,2021,Tree-cover strata of the tile points,CC BY 4.0
+GMBA Mountain Inventory v2.0 (standard),doi:10.48601/earthenv-t9k2-1407,vector,-,Mountain mask of the exposure map,CC BY 4.0
+MODIS MOD13A3 v061,MODIS/061/MOD13A3,1 km,2001-2011,Forest NIRv level to convert exposure into an expected artefact,"NASA LP DAAC, no restrictions"
+H.J. Andrews TV010 permanent plots,"knb-lter-and.2742.28, doi:10.6073/pasta/dc4be3db15934e0e5eb4820f56e5d569",stands,1985-2011 (used),Ground growth against exposure (supplement),CC BY 4.0
+RESOLVE Ecoregions 2017,"Dinerstein et al., 2017",vector,-,Ecoregion and biome of the tiles (Table 1),CC BY 4.0

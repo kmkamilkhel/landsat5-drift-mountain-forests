@@ -1,0 +1,5 @@
+seam,pairs,ratio_of_means_forest_share,ratio_of_means_exposure_abs_mean,ratio_of_means_availability
+"21 N, 60-105 E (asia_hkh | asia_west_south)",1093,1.0020167827606201,1.0398545265197754,0.9981188774108887
+"60 E, 21-40 N (asia_west_south | asia_hkh)",0,,,
+"60 E, 11 S-21 N (asia_west_south boxes 1 | 2)",0,,,
+"45 E, 30-40 N (asia_west_south boxes 3 | 1)",16,0.828828752040863,1.364607334136963,0.9992329478263855

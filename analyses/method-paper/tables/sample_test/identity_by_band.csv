@@ -1,0 +1,14 @@
+band,sampled_cells,reference_cells,max_abs_diff
+forest_share,391,391,2.8610229518832853e-08
+forest_share_30,391,391,2.8610229518832853e-08
+forest_share_not_assessable,391,391,0.0
+forest_share_sun_both_sides,391,391,2.8610229518832853e-08
+forest_share_no_exposure,391,391,0.0
+exposure_mean,391,391,4.574050915806538e-09
+exposure_abs_mean,391,391,4.946784981640917e-09
+share_above_005,391,391,2.9689788849651677e-08
+share_below_m005,391,391,2.8610229518832853e-08
+exposure_mean_30,391,391,3.6420059190689358e-09
+exposure_abs_mean_30,391,391,3.5573577833458714e-09
+availability,391,391,5.0895690995034215e-08
+nirv_level,391,391,1.1223602269794242e-08

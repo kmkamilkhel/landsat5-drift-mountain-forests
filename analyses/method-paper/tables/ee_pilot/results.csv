@@ -1,0 +1,14 @@
+,0
+nirv_rho_1km,0.8142224704167722
+nirv_ratio_median_mcd43_over_mod13,1.0763955199965254
+nirv_cells,1876.0
+mcd43a4_over_landsat_median,1.1553155178426882
+mcd43a4_tile_rho_with_landsat,0.9047619047619048
+mod13a3_over_landsat_median,1.0730213966811424
+mod13a3_tile_rho_with_landsat,0.9047619047619048
+kalam_points_outside_forest_mask,0.44345442083618913
+forest_share_not_assessable,6.761911031105683e-10
+exposure_rate,0.601479971443946
+mod13a3_rate,0.04143338789841043
+mcd43a4_rate,0.5390955548673225
+spent,0.08041978889041476

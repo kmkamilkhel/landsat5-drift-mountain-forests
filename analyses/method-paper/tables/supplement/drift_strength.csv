@@ -1,0 +1,9 @@
+Site,Points,"Spearman, ΔF0 vs modelled drift","Spearman, Δcos i vs modelled drift","Sign agreement, ΔF0 (%)","Sign agreement, Δcos i (%)","Spearman, ΔF0 vs observed NIRv trend"
+Kalam,5836,0.93,0.88,90,78,0.51
+Ghandruk,5676,0.93,0.90,89,66,0.49
+Centovalli,5555,0.97,0.96,95,69,0.42
+H.J. Andrews,3851,0.96,0.94,94,70,0.21
+Aizu,5571,0.94,0.92,94,56,0.29
+Huilo Huilo,3800,0.97,0.93,96,56,0.20
+Tapantí,3806,0.89,0.92,87,42,0.21
+Podocarpus,1029,0.89,0.92,89,37,0.00

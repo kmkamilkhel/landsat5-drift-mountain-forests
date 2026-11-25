@@ -1,0 +1,73 @@
+tile,sensor,mode,min points,years,slope
+Kalam,L5,raw,0,7,0.42670047824537594
+Kalam,L5,raw,30,7,0.42670047824537594
+Kalam,L5,stack,0,7,-0.2345259263156728
+Kalam,L5,stack,30,7,-0.2345259263156728
+Kalam,L5,predicted-removed,0,7,-3.841742997357858
+Kalam,L5,predicted-removed,30,7,-3.841742997357858
+Kalam,L7,raw,0,12,-0.3774965043216476
+Kalam,L7,raw,30,12,-0.3774965043216476
+Kalam,L7,stack,0,12,0.4931924500563897
+Kalam,L7,stack,30,12,0.4931924500563897
+Kalam,L7,predicted-removed,0,12,-3.3379393230276837
+Kalam,L7,predicted-removed,30,12,-3.3379393230276837
+Ghandruk,L5,raw,0,9,4.8382592580605355
+Ghandruk,L5,raw,30,9,4.8382592580605355
+Ghandruk,L5,stack,0,9,3.665617911925989
+Ghandruk,L5,stack,30,9,3.665617911925989
+Ghandruk,L5,predicted-removed,0,9,0.05335043987173109
+Ghandruk,L5,predicted-removed,30,9,0.05335043987173109
+Ghandruk,L7,raw,0,12,-0.21586264503076213
+Ghandruk,L7,raw,30,12,-0.21586264503076213
+Ghandruk,L7,stack,0,12,1.7047576584311441
+Ghandruk,L7,stack,30,12,1.7047576584311441
+Ghandruk,L7,predicted-removed,0,12,0.04667235167999812
+Ghandruk,L7,predicted-removed,30,12,0.04667235167999812
+Centovalli,L5,raw,0,11,9.110384526726136
+Centovalli,L5,raw,30,11,9.110384526726136
+Centovalli,L5,stack,0,11,-2.0918654694572494
+Centovalli,L5,stack,30,11,-2.0918654694572494
+Centovalli,L5,predicted-removed,0,11,-0.44108984703293896
+Centovalli,L5,predicted-removed,30,11,-0.44108984703293896
+Centovalli,L7,raw,0,12,6.362708775568618
+Centovalli,L7,raw,30,12,6.362708775568618
+Centovalli,L7,stack,0,12,1.9344452981664104
+Centovalli,L7,stack,30,12,1.9344452981664104
+Centovalli,L7,predicted-removed,0,12,2.768445361352248
+Centovalli,L7,predicted-removed,30,12,2.768445361352248
+Huilo Huilo,L5,raw,0,9,10.917704959862904
+Huilo Huilo,L5,raw,30,9,10.917704959862904
+Huilo Huilo,L5,stack,0,9,-7.125220307839138
+Huilo Huilo,L5,stack,30,9,-7.125220307839138
+Huilo Huilo,L5,predicted-removed,0,9,-10.47364691987222
+Huilo Huilo,L5,predicted-removed,30,9,-10.47364691987222
+Huilo Huilo,L7,raw,0,12,-9.250953829120732
+Huilo Huilo,L7,raw,30,12,-9.250953829120732
+Huilo Huilo,L7,stack,0,12,-9.86866113636455
+Huilo Huilo,L7,stack,30,12,-9.86866113636455
+Huilo Huilo,L7,predicted-removed,0,12,-20.17301350182281
+Huilo Huilo,L7,predicted-removed,30,12,-20.17301350182281
+H.J. Andrews,L5,raw,0,12,13.799078032598095
+H.J. Andrews,L5,raw,30,12,13.799078032598095
+H.J. Andrews,L5,stack,0,12,5.320726138753242
+H.J. Andrews,L5,stack,30,12,5.320726138753242
+H.J. Andrews,L5,predicted-removed,0,12,6.517687505483167
+H.J. Andrews,L5,predicted-removed,30,12,6.517687505483167
+H.J. Andrews,L7,raw,0,12,2.0795986088992477
+H.J. Andrews,L7,raw,30,12,2.0795986088992477
+H.J. Andrews,L7,stack,0,12,3.302341522151955
+H.J. Andrews,L7,stack,30,12,3.302341522151955
+H.J. Andrews,L7,predicted-removed,0,12,-2.4308132040742
+H.J. Andrews,L7,predicted-removed,30,12,-2.4308132040742
+Aizu,L5,raw,0,11,11.466989156575409
+Aizu,L5,raw,30,11,11.466989156575409
+Aizu,L5,stack,0,11,8.558948172253874
+Aizu,L5,stack,30,11,8.558948172253874
+Aizu,L5,predicted-removed,0,11,-2.4395886129622566
+Aizu,L5,predicted-removed,30,11,-2.4395886129622566
+Aizu,L7,raw,0,12,2.120869854259281
+Aizu,L7,raw,30,12,2.120869854259281
+Aizu,L7,stack,0,12,10.832306423401425
+Aizu,L7,stack,30,12,10.832306423401425
+Aizu,L7,predicted-removed,0,12,3.729649621977462
+Aizu,L7,predicted-removed,30,12,3.729649621977462

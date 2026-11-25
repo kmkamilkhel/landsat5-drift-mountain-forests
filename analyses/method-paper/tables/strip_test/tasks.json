@@ -1,0 +1,82 @@
+{
+ "drift_striptest_alps_west_3x3_0": {
+  "id": "M4AXG5W7GUKUNPQTRPAWPI6C",
+  "submitted": "2026-11-14 15:20:10",
+  "export": "drift_striptest_alps_west_3x3_0",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.028835154639350043
+ },
+ "drift_striptest_alps_west_3x3_1": {
+  "id": "74J23IUDPI2QH5V6YLKIWUF5",
+  "submitted": "2026-11-14 15:21:47",
+  "export": "drift_striptest_alps_west_3x3_1",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.046978624131944445
+ },
+ "drift_striptest_alps_west_3x3_2": {
+  "id": "HMXN6SRR6C7DQJZ35EP42AIX",
+  "submitted": "2026-11-14 15:24:24",
+  "export": "drift_striptest_alps_west_3x3_2",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.04225584242078993
+ },
+ "drift_striptest_alps_east_5x5_0": {
+  "id": "KKIBW6TJQDBCB4Y55LRC6XV7",
+  "submitted": "2026-11-14 15:28:47",
+  "export": "drift_striptest_alps_east_5x5_0",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.014240397347344292
+ },
+ "drift_striptest_alps_east_5x5_1": {
+  "id": "LP5GGVX3LJVMXQ2CVINQDSIL",
+  "submitted": "2026-11-14 15:30:43",
+  "export": "drift_striptest_alps_east_5x5_1",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.023304034339057075
+ },
+ "drift_striptest_alps_east_5x5_2": {
+  "id": "65TOXLSUXCKBLQTW3UAKQEDE",
+  "submitted": "2026-11-14 15:33:41",
+  "export": "drift_striptest_alps_east_5x5_2",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.010176827112833658
+ },
+ "drift_striptest_alps_east_5x5_3": {
+  "id": "XV5ZKYGQU6USAA33CDW72JME",
+  "submitted": "2026-11-14 15:35:17",
+  "export": "drift_striptest_alps_east_5x5_3",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.015815729565090603
+ },
+ "drift_striptest_alps_east_5x5_4": {
+  "id": "BZSBCX3ZNZDFVUUDOWADW75S",
+  "submitted": "2026-11-14 15:36:10",
+  "export": "drift_striptest_alps_east_5x5_4",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.0491120105319553
+ },
+ "drift_striptest_alps_east_5x5_5": {
+  "id": "5B3CDI3OMZQFOITW5JMJLA5V",
+  "submitted": "2026-11-14 15:39:51",
+  "export": "drift_striptest_alps_east_5x5_5",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.04828434838189019
+ },
+ "drift_striptest_alps_east_5x5_6": {
+  "id": "FETBPH7ZULTWIOYJDFZFAS25",
+  "submitted": "2026-11-14 15:41:26",
+  "export": "drift_striptest_alps_east_5x5_6",
+  "state": "COMPLETED",
+  "error": "",
+  "eecu_h": 0.044952371385362414
+ }
+}

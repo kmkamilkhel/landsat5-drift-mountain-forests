@@ -1,0 +1,7 @@
+Site,Series,"Within ±0.1 (%), NIRv, exact c","High at ≥ 0.7 (%), NIRv, exact c","Within ±0.1 (%), NIRv, perturbed c","High at ≥ 0.7 (%), NIRv, perturbed c","Within ±0.1 (%), NDVI, exact c","High at ≥ 0.7 (%), NDVI, exact c","Within ±0.1 (%), NDVI, perturbed c","High at ≥ 0.7 (%), NDVI, perturbed c","False high, control (%)"
+Kalam,Landsat 5,93.8,100.0 (824),93.3,100.0 (776),94.9,100.0 (8),93.6,60.0 (5),0.0
+Kalam,Landsat 5+7,95.2,100.0 (649),94.6,100.0 (608),96.2,80.0 (5),94.0,66.7 (3),0.0
+Kalam,Landsat 8-9,100.0,-,100.0,-,99.6,-,99.4,-,0.0
+Ghandruk,Landsat 5,94.2,100.0 (504),92.9,99.8 (486),92.4,89.7 (165),90.2,85.5 (117),0.0
+Ghandruk,Landsat 5+7,93.9,99.6 (276),93.2,99.6 (251),93.2,80.8 (99),91.7,80.3 (76),0.0
+Ghandruk,Landsat 8-9,100.0,-,100.0,-,99.5,-,98.8,-,0.0
