@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this code or the drift-exposure product, please cite the archive below."
 type: software
-title: "Code and data for: Landsat 5 orbit drift creates opposite false vegetation trends on west- and east-facing mountain forest slopes"
-version: 1.0.0
-doi: 10.5281/zenodo.24507256
+title: "Code and data for: Landsat 5 orbit drift creates opposite false trends on west- and east-facing mountain forest slopes, largest in near-infrared indices"
+version: 1.1.0
+doi: 10.5281/zenodo.24598888
 authors:
   - family-names: Mehmood
     given-names: Kaleem
@@ -20,12 +20,12 @@ license:
   - CC-BY-4.0
 abstract: >-
   Analysis code, result tables, figures, a Landsat 5 scene inventory and the 1 km drift-exposure product of Asian
-  mountain forest for a study of how the orbit drift of Landsat 5 creates opposite false vegetation trends on west- and
-  east-facing mountain forest slopes.
+  mountain forest for a study of how the orbit drift of Landsat 5 creates opposite false trends on west- and
+  east-facing mountain forest slopes, largest in near-infrared indices, and of the artefact predicted for the settings
+  of published Landsat trend studies.
 keywords:
   - Landsat
   - orbit drift
-  - overpass time
   - topographic correction
   - mountain forest
   - NIRv

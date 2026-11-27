@@ -1,16 +1,22 @@
 # Landsat 5 orbit drift and mountain forest trends
 
-Code and data for the paper "Landsat 5 orbit drift creates opposite false vegetation trends on west- and east-facing mountain forest slopes" (Kaleem Mehmood and Fahad Shahzad; submitted). The paper shows that the later
+Code and data for the paper "Landsat 5 orbit drift creates opposite false trends on west- and east-facing mountain forest slopes, largest in near-infrared indices" (Kaleem Mehmood and Fahad Shahzad; submitted). The paper shows that the later
 overpass of the drifting Landsat 5 created false vegetation trends of opposite sign on west- and east-facing mountain
 forest slopes, compares Landsat 5 with Landsat 7 at mid-latitude forest tiles, tests a stack-level topographic
-correction and maps drift exposure of Asian mountain forest at 1 km.
+correction, maps drift exposure of Asian mountain forest at 1 km, and predicts the artefact for the settings of
+published Landsat trend studies.
 
-Archive (code snapshot and the drift-exposure product): https://doi.org/10.5281/zenodo.24507256
+Archive (code snapshot and the drift-exposure product): version 1.1.0, https://doi.org/10.5281/zenodo.24598888; all versions:
+https://doi.org/10.5281/zenodo.24507255
 
 ## Contents
 
-- `notebooks/`: analysis notebooks 01-34, run in the order of their numbers (34 draws the graphical abstract).
-- `src/drift/`: helper module (point tables, path/row parameters, exposure, block resampling, synthetic tests).
+- `notebooks/`: analysis notebooks 01-36, run in the order of their numbers (34 draws the graphical abstract; 35 and
+  36 predict the drift artefact for the settings of published studies, with plain-script copies in `scripts/`).
+- `src/drift/`: helper module (point tables, path/row parameters, exposure, block resampling, synthetic tests, and
+  `xie.py` and `audit.py` for the artefact predicted for published studies).
+- `scripts/make_table7.py`: writes the table of published studies (`tables/paper/table7_published_studies.csv`) from
+  the results register.
 - `scripts/point_tables/`: scripts that extract the Landsat point tables of the nine test tiles in Earth Engine and
   compute the west-minus-east correction tables from them (see How to reproduce).
 - `analyses/method-paper/tables/`: the result tables behind every number of the paper; `tables/supplement/` holds the
@@ -35,7 +41,8 @@ Archive (code snapshot and the drift-exposure product): https://doi.org/10.5281/
 4. **Earth Engine or local.**
    - Earth Engine: 07 (the drift-exposure map, by continent) and 17 (the Ghandruk drift-trend map); 03, 05, 08 and
      10-13 are cost and design tests of the map, kept as a record.
-   - Local: 01, 02, 04, 06, 09, 14-16 and 18-34. Notebooks 09, 32 and 34 need only the tables in this repository.
+   - Local: 01, 02, 04, 06, 09, 14-16 and 18-36. Notebooks 09, 32 and 34 need only the tables in this repository;
+     35 and 36 need the Landsat 5 scene inventory in this repository and the tile point tables and stack models.
 5. **Point tables of the test tiles.** `scripts/point_tables/` holds the scripts that made the tile inputs; each
    script's header says what it produces and which figures and tables use it. In order: `point_tables.py` (Earth
    Engine: sample points, scene lookups and yearly image tables, exported to Drive), `local_models.py` (point tables
@@ -92,6 +99,6 @@ Code: MIT (`LICENSE`). Tables, figures, the scene inventory and the drift-exposu
 
 ## How to cite
 
-Mehmood, K., Shahzad, F., 2026. Code and data for: Landsat 5 orbit drift creates opposite false vegetation trends on west- and east-facing mountain forest slopes. Zenodo. https://doi.org/10.5281/zenodo.24507256
+Mehmood, K., Shahzad, F., 2026. Code and data for: Landsat 5 orbit drift creates opposite false trends on west- and east-facing mountain forest slopes, largest in near-infrared indices (version 1.1.0). Zenodo. https://doi.org/10.5281/zenodo.24598888
 
 Citation metadata: `CITATION.cff`.

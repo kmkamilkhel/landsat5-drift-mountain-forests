@@ -1,0 +1,301 @@
+study,lat,index,dates,time,sum,size
+baglioni,42.0,evi,1 Aug,base,92,120
+baglioni,42.0,evi,1 Aug,post +10,92,120
+baglioni,42.0,evi,1 Aug,post -10,96,120
+baglioni,42.0,evi,1 Aug,pre +10,92,120
+baglioni,42.0,evi,1 Aug,pre -10,92,120
+baglioni,42.0,evi,15 Aug,base,96,120
+baglioni,42.0,evi,15 Aug,post +10,96,120
+baglioni,42.0,evi,15 Aug,post -10,107,120
+baglioni,42.0,evi,15 Aug,pre +10,96,120
+baglioni,42.0,evi,15 Aug,pre -10,96,120
+baglioni,42.0,evi,15 Jul,base,67,120
+baglioni,42.0,evi,15 Jul,post +10,48,120
+baglioni,42.0,evi,15 Jul,post -10,78,120
+baglioni,42.0,evi,15 Jul,pre +10,67,120
+baglioni,42.0,evi,15 Jul,pre -10,67,120
+baglioni,42.0,evi,15 Jun,base,48,120
+baglioni,42.0,evi,15 Jun,post +10,36,120
+baglioni,42.0,evi,15 Jun,post -10,48,120
+baglioni,42.0,evi,15 Jun,pre +10,48,120
+baglioni,42.0,evi,15 Jun,pre -10,48,120
+baglioni,42.0,evi,15 Sep,base,111,120
+baglioni,42.0,evi,15 Sep,post +10,111,120
+baglioni,42.0,evi,15 Sep,post -10,111,120
+baglioni,42.0,evi,15 Sep,pre +10,111,120
+baglioni,42.0,evi,15 Sep,pre -10,111,120
+baglioni,42.0,ndvi,1 Aug,base,92,120
+baglioni,42.0,ndvi,1 Aug,post +10,92,120
+baglioni,42.0,ndvi,1 Aug,post -10,96,120
+baglioni,42.0,ndvi,1 Aug,pre +10,92,120
+baglioni,42.0,ndvi,1 Aug,pre -10,92,120
+baglioni,42.0,ndvi,15 Aug,base,96,120
+baglioni,42.0,ndvi,15 Aug,post +10,96,120
+baglioni,42.0,ndvi,15 Aug,post -10,111,120
+baglioni,42.0,ndvi,15 Aug,pre +10,96,120
+baglioni,42.0,ndvi,15 Aug,pre -10,96,120
+baglioni,42.0,ndvi,15 Jul,base,67,120
+baglioni,42.0,ndvi,15 Jul,post +10,48,120
+baglioni,42.0,ndvi,15 Jul,post -10,78,120
+baglioni,42.0,ndvi,15 Jul,pre +10,67,120
+baglioni,42.0,ndvi,15 Jul,pre -10,67,120
+baglioni,42.0,ndvi,15 Jun,base,48,120
+baglioni,42.0,ndvi,15 Jun,post +10,36,120
+baglioni,42.0,ndvi,15 Jun,post -10,48,120
+baglioni,42.0,ndvi,15 Jun,pre +10,48,120
+baglioni,42.0,ndvi,15 Jun,pre -10,48,120
+baglioni,42.0,ndvi,15 Sep,base,111,120
+baglioni,42.0,ndvi,15 Sep,post +10,111,120
+baglioni,42.0,ndvi,15 Sep,post -10,111,120
+baglioni,42.0,ndvi,15 Sep,pre +10,111,120
+baglioni,42.0,ndvi,15 Sep,pre -10,111,120
+baglioni,42.0,tca,1 Aug,base,80,120
+baglioni,42.0,tca,1 Aug,post +10,80,120
+baglioni,42.0,tca,1 Aug,post -10,88,120
+baglioni,42.0,tca,1 Aug,pre +10,80,120
+baglioni,42.0,tca,1 Aug,pre -10,80,120
+baglioni,42.0,tca,15 Aug,base,88,120
+baglioni,42.0,tca,15 Aug,post +10,88,120
+baglioni,42.0,tca,15 Aug,post -10,99,120
+baglioni,42.0,tca,15 Aug,pre +10,88,120
+baglioni,42.0,tca,15 Aug,pre -10,88,120
+baglioni,42.0,tca,15 Jul,base,59,120
+baglioni,42.0,tca,15 Jul,post +10,40,120
+baglioni,42.0,tca,15 Jul,post -10,66,120
+baglioni,42.0,tca,15 Jul,pre +10,59,120
+baglioni,42.0,tca,15 Jul,pre -10,59,120
+baglioni,42.0,tca,15 Jun,base,40,120
+baglioni,42.0,tca,15 Jun,post +10,28,120
+baglioni,42.0,tca,15 Jun,post -10,40,120
+baglioni,42.0,tca,15 Jun,pre +10,40,120
+baglioni,42.0,tca,15 Jun,pre -10,40,120
+baglioni,42.0,tca,15 Sep,base,103,120
+baglioni,42.0,tca,15 Sep,post +10,103,120
+baglioni,42.0,tca,15 Sep,post -10,103,120
+baglioni,42.0,tca,15 Sep,pre +10,103,120
+baglioni,42.0,tca,15 Sep,pre -10,103,120
+baglioni,46.0,evi,1 Aug,base,96,120
+baglioni,46.0,evi,1 Aug,post +10,96,120
+baglioni,46.0,evi,1 Aug,post -10,96,120
+baglioni,46.0,evi,1 Aug,pre +10,96,120
+baglioni,46.0,evi,1 Aug,pre -10,96,120
+baglioni,46.0,evi,15 Aug,base,107,120
+baglioni,46.0,evi,15 Aug,post +10,107,120
+baglioni,46.0,evi,15 Aug,post -10,107,120
+baglioni,46.0,evi,15 Aug,pre +10,107,120
+baglioni,46.0,evi,15 Aug,pre -10,107,120
+baglioni,46.0,evi,15 Jul,base,92,120
+baglioni,46.0,evi,15 Jul,post +10,84,120
+baglioni,46.0,evi,15 Jul,post -10,92,120
+baglioni,46.0,evi,15 Jul,pre +10,92,120
+baglioni,46.0,evi,15 Jul,pre -10,92,120
+baglioni,46.0,evi,15 Jun,base,67,120
+baglioni,46.0,evi,15 Jun,post +10,48,120
+baglioni,46.0,evi,15 Jun,post -10,78,120
+baglioni,46.0,evi,15 Jun,pre +10,67,120
+baglioni,46.0,evi,15 Jun,pre -10,67,120
+baglioni,46.0,evi,15 Sep,base,111,120
+baglioni,46.0,evi,15 Sep,post +10,111,120
+baglioni,46.0,evi,15 Sep,post -10,111,120
+baglioni,46.0,evi,15 Sep,pre +10,111,120
+baglioni,46.0,evi,15 Sep,pre -10,111,120
+baglioni,46.0,ndvi,1 Aug,base,96,120
+baglioni,46.0,ndvi,1 Aug,post +10,96,120
+baglioni,46.0,ndvi,1 Aug,post -10,96,120
+baglioni,46.0,ndvi,1 Aug,pre +10,96,120
+baglioni,46.0,ndvi,1 Aug,pre -10,96,120
+baglioni,46.0,ndvi,15 Aug,base,111,120
+baglioni,46.0,ndvi,15 Aug,post +10,111,120
+baglioni,46.0,ndvi,15 Aug,post -10,111,120
+baglioni,46.0,ndvi,15 Aug,pre +10,111,120
+baglioni,46.0,ndvi,15 Aug,pre -10,111,120
+baglioni,46.0,ndvi,15 Jul,base,92,120
+baglioni,46.0,ndvi,15 Jul,post +10,84,120
+baglioni,46.0,ndvi,15 Jul,post -10,92,120
+baglioni,46.0,ndvi,15 Jul,pre +10,92,120
+baglioni,46.0,ndvi,15 Jul,pre -10,92,120
+baglioni,46.0,ndvi,15 Jun,base,67,120
+baglioni,46.0,ndvi,15 Jun,post +10,48,120
+baglioni,46.0,ndvi,15 Jun,post -10,78,120
+baglioni,46.0,ndvi,15 Jun,pre +10,67,120
+baglioni,46.0,ndvi,15 Jun,pre -10,67,120
+baglioni,46.0,ndvi,15 Sep,base,111,120
+baglioni,46.0,ndvi,15 Sep,post +10,111,120
+baglioni,46.0,ndvi,15 Sep,post -10,111,120
+baglioni,46.0,ndvi,15 Sep,pre +10,111,120
+baglioni,46.0,ndvi,15 Sep,pre -10,111,120
+baglioni,46.0,tca,1 Aug,base,88,120
+baglioni,46.0,tca,1 Aug,post +10,88,120
+baglioni,46.0,tca,1 Aug,post -10,88,120
+baglioni,46.0,tca,1 Aug,pre +10,88,120
+baglioni,46.0,tca,1 Aug,pre -10,88,120
+baglioni,46.0,tca,15 Aug,base,99,120
+baglioni,46.0,tca,15 Aug,post +10,99,120
+baglioni,46.0,tca,15 Aug,post -10,99,120
+baglioni,46.0,tca,15 Aug,pre +10,99,120
+baglioni,46.0,tca,15 Aug,pre -10,99,120
+baglioni,46.0,tca,15 Jul,base,80,120
+baglioni,46.0,tca,15 Jul,post +10,72,120
+baglioni,46.0,tca,15 Jul,post -10,80,120
+baglioni,46.0,tca,15 Jul,pre +10,80,120
+baglioni,46.0,tca,15 Jul,pre -10,80,120
+baglioni,46.0,tca,15 Jun,base,59,120
+baglioni,46.0,tca,15 Jun,post +10,40,120
+baglioni,46.0,tca,15 Jun,post -10,66,120
+baglioni,46.0,tca,15 Jun,pre +10,59,120
+baglioni,46.0,tca,15 Jun,pre -10,59,120
+baglioni,46.0,tca,15 Sep,base,95,120
+baglioni,46.0,tca,15 Sep,post +10,99,120
+baglioni,46.0,tca,15 Sep,post -10,91,120
+baglioni,46.0,tca,15 Sep,pre +10,95,120
+baglioni,46.0,tca,15 Sep,pre -10,95,120
+bayle25,44.15,kndvi,1 Aug,base,96,120
+bayle25,44.15,kndvi,1 Aug,post +10,92,120
+bayle25,44.15,kndvi,1 Aug,post -10,96,120
+bayle25,44.15,kndvi,1 Aug,pre +10,96,120
+bayle25,44.15,kndvi,1 Aug,pre -10,96,120
+bayle25,44.15,kndvi,15 Aug,base,111,120
+bayle25,44.15,kndvi,15 Aug,post +10,111,120
+bayle25,44.15,kndvi,15 Aug,post -10,111,120
+bayle25,44.15,kndvi,15 Aug,pre +10,111,120
+bayle25,44.15,kndvi,15 Aug,pre -10,111,120
+bayle25,44.15,kndvi,15 Jul,base,84,120
+bayle25,44.15,kndvi,15 Jul,post +10,67,120
+bayle25,44.15,kndvi,15 Jul,post -10,92,120
+bayle25,44.15,kndvi,15 Jul,pre +10,84,120
+bayle25,44.15,kndvi,15 Jul,pre -10,84,120
+bayle25,44.15,kndvi,15 Jun,base,48,120
+bayle25,44.15,kndvi,15 Jun,post +10,44,120
+bayle25,44.15,kndvi,15 Jun,post -10,48,120
+bayle25,44.15,kndvi,15 Jun,pre +10,48,120
+bayle25,44.15,kndvi,15 Jun,pre -10,48,120
+bayle25,44.15,kndvi,15 Sep,base,111,120
+bayle25,44.15,kndvi,15 Sep,post +10,111,120
+bayle25,44.15,kndvi,15 Sep,post -10,111,120
+bayle25,44.15,kndvi,15 Sep,pre +10,111,120
+bayle25,44.15,kndvi,15 Sep,pre -10,111,120
+chipman,44.27,ndvi,summer mean,base,11,30
+chipman,44.27,ndvi,summer mean,post +10,11,30
+chipman,44.27,ndvi,summer mean,post -10,11,30
+chipman,44.27,ndvi,summer mean,pre +10,11,30
+chipman,44.27,ndvi,summer mean,pre -10,11,30
+fan,25.0,evi2,1 Aug,base,36,120
+fan,25.0,evi2,1 Aug,post +10,0,120
+fan,25.0,evi2,1 Aug,post -10,48,120
+fan,25.0,evi2,1 Aug,pre +10,36,120
+fan,25.0,evi2,1 Aug,pre -10,36,120
+fan,25.0,evi2,1 Jul,base,0,120
+fan,25.0,evi2,1 Jul,post +10,0,120
+fan,25.0,evi2,1 Jul,post -10,36,120
+fan,25.0,evi2,1 Jul,pre +10,0,120
+fan,25.0,evi2,1 Jul,pre -10,0,120
+fan,25.0,evi2,1 Jun,base,0,120
+fan,25.0,evi2,1 Jun,post +10,0,120
+fan,25.0,evi2,1 Jun,post -10,16,120
+fan,25.0,evi2,1 Jun,pre +10,0,120
+fan,25.0,evi2,1 Jun,pre -10,0,120
+fan,25.0,evi2,1 Oct,base,111,120
+fan,25.0,evi2,1 Oct,post +10,96,120
+fan,25.0,evi2,1 Oct,post -10,111,120
+fan,25.0,evi2,1 Oct,pre +10,111,120
+fan,25.0,evi2,1 Oct,pre -10,111,120
+fan,25.0,evi2,1 Sep,base,72,120
+fan,25.0,evi2,1 Sep,post +10,48,120
+fan,25.0,evi2,1 Sep,post -10,92,120
+fan,25.0,evi2,1 Sep,pre +10,72,120
+fan,25.0,evi2,1 Sep,pre -10,72,120
+macek,34.0,ndvi,1 Aug,base,11,30
+macek,34.0,ndvi,1 Aug,post +10,11,30
+macek,34.0,ndvi,1 Aug,post -10,11,30
+macek,34.0,ndvi,1 Aug,pre +10,11,30
+macek,34.0,ndvi,1 Aug,pre -10,11,30
+macek,34.0,ndvi,1 Jul,base,10,30
+macek,34.0,ndvi,1 Jul,post +10,5,30
+macek,34.0,ndvi,1 Jul,post -10,10,30
+macek,34.0,ndvi,1 Jul,pre +10,10,30
+macek,34.0,ndvi,1 Jul,pre -10,10,30
+macek,34.0,ndvi,1 Jun,base,10,30
+macek,34.0,ndvi,1 Jun,post +10,5,30
+macek,34.0,ndvi,1 Jun,post -10,10,30
+macek,34.0,ndvi,1 Jun,pre +10,10,30
+macek,34.0,ndvi,1 Jun,pre -10,10,30
+macek,34.0,ndvi,1 Sep,base,21,30
+macek,34.0,ndvi,1 Sep,post +10,16,30
+macek,34.0,ndvi,1 Sep,post -10,21,30
+macek,34.0,ndvi,1 Sep,pre +10,21,30
+macek,34.0,ndvi,1 Sep,pre -10,21,30
+zou,30.0,ndvi,1 Aug,base,11,30
+zou,30.0,ndvi,1 Aug,post +10,5,30
+zou,30.0,ndvi,1 Aug,post -10,11,30
+zou,30.0,ndvi,1 Aug,pre +10,11,30
+zou,30.0,ndvi,1 Aug,pre -10,11,30
+zou,30.0,ndvi,1 Jul,base,0,30
+zou,30.0,ndvi,1 Jul,post +10,0,30
+zou,30.0,ndvi,1 Jul,post -10,5,30
+zou,30.0,ndvi,1 Jul,pre +10,0,30
+zou,30.0,ndvi,1 Jul,pre -10,0,30
+zou,30.0,ndvi,1 Jun,base,0,30
+zou,30.0,ndvi,1 Jun,post +10,0,30
+zou,30.0,ndvi,1 Jun,post -10,5,30
+zou,30.0,ndvi,1 Jun,pre +10,0,30
+zou,30.0,ndvi,1 Jun,pre -10,0,30
+zou,30.0,ndvi,1 Oct,base,21,30
+zou,30.0,ndvi,1 Oct,post +10,21,30
+zou,30.0,ndvi,1 Oct,post -10,21,30
+zou,30.0,ndvi,1 Oct,pre +10,21,30
+zou,30.0,ndvi,1 Oct,pre -10,21,30
+zou,30.0,ndvi,1 Sep,base,16,30
+zou,30.0,ndvi,1 Sep,post +10,12,30
+zou,30.0,ndvi,1 Sep,post -10,16,30
+zou,30.0,ndvi,1 Sep,pre +10,16,30
+zou,30.0,ndvi,1 Sep,pre -10,16,30
+zou,46.0,ndvi,1 Aug,base,16,30
+zou,46.0,ndvi,1 Aug,post +10,16,30
+zou,46.0,ndvi,1 Aug,post -10,16,30
+zou,46.0,ndvi,1 Aug,pre +10,16,30
+zou,46.0,ndvi,1 Aug,pre -10,16,30
+zou,46.0,ndvi,1 Jul,base,11,30
+zou,46.0,ndvi,1 Jul,post +10,11,30
+zou,46.0,ndvi,1 Jul,post -10,12,30
+zou,46.0,ndvi,1 Jul,pre +10,11,30
+zou,46.0,ndvi,1 Jul,pre -10,11,30
+zou,46.0,ndvi,1 Jun,base,12,30
+zou,46.0,ndvi,1 Jun,post +10,11,30
+zou,46.0,ndvi,1 Jun,post -10,12,30
+zou,46.0,ndvi,1 Jun,pre +10,12,30
+zou,46.0,ndvi,1 Jun,pre -10,12,30
+zou,46.0,ndvi,1 Oct,base,26,30
+zou,46.0,ndvi,1 Oct,post +10,26,30
+zou,46.0,ndvi,1 Oct,post -10,26,30
+zou,46.0,ndvi,1 Oct,pre +10,26,30
+zou,46.0,ndvi,1 Oct,pre -10,26,30
+zou,46.0,ndvi,1 Sep,base,21,30
+zou,46.0,ndvi,1 Sep,post +10,21,30
+zou,46.0,ndvi,1 Sep,post -10,21,30
+zou,46.0,ndvi,1 Sep,pre +10,21,30
+zou,46.0,ndvi,1 Sep,pre -10,21,30
+zou,62.0,ndvi,1 Aug,base,25,30
+zou,62.0,ndvi,1 Aug,post +10,25,30
+zou,62.0,ndvi,1 Aug,post -10,25,30
+zou,62.0,ndvi,1 Aug,pre +10,25,30
+zou,62.0,ndvi,1 Aug,pre -10,25,30
+zou,62.0,ndvi,1 Jul,base,21,30
+zou,62.0,ndvi,1 Jul,post +10,21,30
+zou,62.0,ndvi,1 Jul,post -10,21,30
+zou,62.0,ndvi,1 Jul,pre +10,21,30
+zou,62.0,ndvi,1 Jul,pre -10,21,30
+zou,62.0,ndvi,1 Jun,base,21,30
+zou,62.0,ndvi,1 Jun,post +10,21,30
+zou,62.0,ndvi,1 Jun,post -10,21,30
+zou,62.0,ndvi,1 Jun,pre +10,21,30
+zou,62.0,ndvi,1 Jun,pre -10,21,30
+zou,62.0,ndvi,1 Oct,base,11,30
+zou,62.0,ndvi,1 Oct,post +10,15,30
+zou,62.0,ndvi,1 Oct,post -10,10,30
+zou,62.0,ndvi,1 Oct,pre +10,11,30
+zou,62.0,ndvi,1 Oct,pre -10,11,30
+zou,62.0,ndvi,1 Sep,base,26,30
+zou,62.0,ndvi,1 Sep,post +10,26,30
+zou,62.0,ndvi,1 Sep,post -10,26,30
+zou,62.0,ndvi,1 Sep,pre +10,26,30
+zou,62.0,ndvi,1 Sep,pre -10,26,30

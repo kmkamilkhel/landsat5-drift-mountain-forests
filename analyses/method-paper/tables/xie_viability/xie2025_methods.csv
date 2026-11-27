@@ -1,0 +1,16 @@
+item,Xie et al. (2025)
+Sensors,"Landsat 5 TM, 7 ETM+, 8 OLI surface reflectance, processed in Google Earth Engine"
+Years,"1991-2020 (GAI before 1991 limited, about 50 % availability)"
+Sensor mix per year,not stated in the main text (July-August maximum over the available images)
+SLC-off Landsat 7 use,not stated in the main text
+Cloud masking,CFMask
+Harmonisation,Roy et al. (2016) spectral harmonisation to standardise NDVI (OLI to ETM+)
+Compositing,"per pixel, maximum NDVI of July and August, each year"
+DEM,"ASTER GDEM v2, 30 m; Eq. (1) prints Aspect = atan2(dZ/dY, -dZ/dX) without the compass conversion; assumed here to be the usual compass aspect"
+Slope range,5-25 deg (steeper pixels excluded to limit topographic effects)
+West / east,aspect 225-315 deg / 45-135 deg
+Land cover,"ESA WorldCover grassland, resampled to 30 m"
+Averaging,NDVI averaged over west and east pixels within 3 x 3 km cells (cells with < 50 pixels masked)
+Asymmetry index,GAI = NDVI_west / NDVI_east per cell; trend of plateau-mean GAI +0.00067 per year
+NDVI trends,0.0040 (west) and 0.0035 (east) NDVI per year; estimator and averaging of the two series not stated in the main text (Fig. 3 for GAI: linear regression)
+Extent,"Tibetan Plateau grassland; coordinates not given in the text (plateau about 26-40 N, 73-104 E)"
